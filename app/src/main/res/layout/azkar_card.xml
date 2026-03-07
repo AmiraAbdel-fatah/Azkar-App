@@ -5,7 +5,7 @@
     android:id="@+id/cardItem"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="15dp"
+    android:layout_margin="12dp"
     android:background="#ffcc73"
     android:elevation="15dp"
     app:cardBackgroundColor="#E2BE7F"
@@ -14,24 +14,59 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="100dp">
+        android:layout_height="150dp">
 
-        <!-- ID changed from cardName to imageName -->
 
         <TextView
             android:id="@+id/imageName"
-            android:layout_width="143dp"
-            android:layout_height="wrap_content"
-            android:layout_margin="25dp"
+            android:layout_width="144dp"
+            android:layout_height="35dp"
+            android:layout_margin="20dp"
             android:text="أذكار الصباح"
             android:textColor="#212121"
-            android:textSize="22sp"
+            android:textSize="18dp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toStartOf="@+id/image"
             app:layout_constraintHorizontal_bias="1.0"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0" />
+
+
+        <TextView
+            android:id="@+id/timeRepeat"
+            android:layout_width="108dp"
+            android:layout_height="20dp"
+            android:layout_margin="20dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="8dp"
+            android:text=" عدد المرات : 3"
+            android:textColor="#212121"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/zekrDetalis"
+            app:layout_constraintEnd_toStartOf="@+id/imageName"
+            app:layout_constraintHorizontal_bias="0.457"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.203" />
+
+        <TextView
+            android:id="@+id/zekrDetalis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:text="سبحان الله"
+            android:textColor="#212121"
+            android:textSize="14sp"
+            android:textStyle="bold"
+
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.993"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageName"
             app:layout_constraintVertical_bias="0.507" />
 
         <ImageView
@@ -43,6 +78,7 @@
             app:layout_constraintHorizontal_bias="0.951"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.185"
             tools:src="@drawable/mornning" />
 
 

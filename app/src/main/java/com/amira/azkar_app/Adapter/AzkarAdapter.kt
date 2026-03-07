@@ -30,6 +30,8 @@ class AzkarAdapter(private val item: List<item>) :
         val item = item[position]
         holder.image.setImageResource(item.image)
         holder.name.text = item.name
+        holder.time.text = item.timeRepeat
+        holder.details.text = item.azkarDetails
     }
 
     override fun getItemCount(): Int = item.size
@@ -38,5 +40,7 @@ class AzkarAdapter(private val item: List<item>) :
     class AzkarViewHolder(val view: View) : RecyclerView.ViewHolder(view) {
         val image: ImageView = view.findViewById(R.id.image)
         val name: TextView = view.findViewById(R.id.imageName)
+        val time: TextView = view.findViewById(R.id.timeRepeat)
+        val details: TextView = view.findViewById(R.id.zekrDetalis)
     }
 }

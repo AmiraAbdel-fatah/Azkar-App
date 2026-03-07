@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/time"
+        android:enabled="true"
+        android:icon="@drawable/time"
+        android:title="Time Prayer"
+
+        />
+
+    <item
+        android:id="@+id/azkar"
+        android:enabled="true"
+        android:icon="@drawable/azkar"
+        android:title="Azkar" />
+
+
+</menu>

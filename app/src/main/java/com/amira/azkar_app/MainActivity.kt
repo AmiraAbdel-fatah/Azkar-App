@@ -1,13 +1,13 @@
 package com.amira.azkar_app
 
 import android.os.Bundle
-import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.amira.azkar_app.Fragments.AzkarFragment
-import com.amira.azkar_app.Fragments.TimePrayerFragment
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.setupWithNavController
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -20,25 +20,32 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        val azkarBtn = findViewById<Button>(R.id.azkarBtn)
-        val timePrayerBtn = findViewById<Button>(R.id.timePrayerBtn)
-
-        supportFragmentManager.beginTransaction()
-            .replace(R.id.fragment_container, AzkarFragment())
-            .commit()
-
-        azkarBtn.setOnClickListener {
-            supportFragmentManager.beginTransaction()
-                .replace(R.id.fragment_container, AzkarFragment())
-                .commit()
+        val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNav)
+        val navHostFragment =
+            supportFragmentManager.findFragmentById(R.id.fragment_container) as NavHostFragment
+        val navController = navHostFragment.navController
+        bottomNav.setupWithNavController(navController)
 
 
-        }
-        timePrayerBtn.setOnClickListener {
-            supportFragmentManager.beginTransaction()
-                .replace(R.id.fragment_container, TimePrayerFragment())
-                .commit()
-        }
+//        val azkarBtn = findViewById<Button>(R.id.azkarBtn)
+//        val timePrayerBtn = findViewById<Button>(R.id.timePrayerBtn)
+//
+//        supportFragmentManager.beginTransaction()
+//            .replace(R.id.fragment_container, AzkarFragment())
+//            .commit()
+//
+//        azkarBtn.setOnClickListener {
+//            supportFragmentManager.beginTransaction()
+//                .replace(R.id.fragment_container, AzkarFragment())
+//                .commit()
+//
+//
+//        }
+//        timePrayerBtn.setOnClickListener {
+//            supportFragmentManager.beginTransaction()
+//                .replace(R.id.fragment_container, TimePrayerFragment())
+//                .commit()
+//        }
     }
 
 }
